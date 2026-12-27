@@ -1,0 +1,446 @@
+===== 2026-12-27 17:30:57 =====
+Interface: en0
+Download: 20026 bytes in 5s (~4005 B/s)
+Upload:   45431 bytes in 5s (~9086 B/s)
+Established connections: 55
+Top IPs by observed packet bytes (sampled capture):
+1704 172.31.1.1
+1250 142.251.110.94
+350 172.16.0.4
+104 172.16.0.5
+72 172.31.1
+
+===== 2026-12-27 17:31:07 =====
+Interface: en0
+Download: 11267 bytes in 5s (~2253 B/s)
+Upload:   25461 bytes in 5s (~5092 B/s)
+Established connections: 55
+Top IPs by observed packet bytes (sampled capture):
+11720 172.31.1.1
+7581 216.239.38.120
+2400 142.251.13.138
+1200 142.251.13.139
+539 172.16.0.5
+
+===== 2026-12-27 17:31:17 =====
+Interface: en0
+Download: 37381 bytes in 5s (~7476 B/s)
+Upload:   76026 bytes in 5s (~15205 B/s)
+Established connections: 53
+Top IPs by observed packet bytes (sampled capture):
+0 34.161.115.43
+0 185.199.111.215
+0 185.166.104.4
+0 172.31.1.1
+
+===== 2026-12-27 17:31:27 =====
+Interface: en0
+Download: 89217 bytes in 5s (~17843 B/s)
+Upload:   95383 bytes in 5s (~19076 B/s)
+Established connections: 44
+Top IPs by observed packet bytes (sampled capture):
+2657 172.31.1.1
+2500 216.239.38.120
+157 172.16.0.5
+36 172.31.1
+36 172.16.0
+
+===== 2026-12-27 17:31:37 =====
+Interface: en0
+Download: 5175 bytes in 5s (~1035 B/s)
+Upload:   16319 bytes in 5s (~3263 B/s)
+Established connections: 43
+Top IPs by observed packet bytes (sampled capture):
+0 46.102.138.40
+0 216.239.38.120
+0 172.31.1.1
+0 150.171.109.51
+0 142.251.157.14
+
+===== 2026-12-27 17:38:29 =====
+Interface: en0
+Download: 8285 bytes in 5s (~1657 B/s)
+Upload:   14123 bytes in 5s (~2824 B/s)
+Established connections: 16
+Top IPs by observed packet bytes (sampled capture):
+No packet data captured (sudo permission or low traffic may be the cause).
+
+===== 2026-12-27 17:38:34 =====
+Interface: en0
+Download: 2230 bytes in 5s (~446 B/s)
+Upload:   18059 bytes in 5s (~3611 B/s)
+Established connections: 16
+Top IPs by observed packet bytes (sampled capture):
+No packet data captured (sudo permission or low traffic may be the cause).
+
+===== 2026-12-27 17:38:39 =====
+Interface: en0
+Download: 596 bytes in 5s (~119 B/s)
+Upload:   3034 bytes in 5s (~606 B/s)
+Established connections: 14
+Top IPs by observed packet bytes (sampled capture):
+No packet data captured (sudo permission or low traffic may be the cause).
+
+===== 2026-12-27 17:38:45 =====
+Interface: en0
+Download: 9166 bytes in 5s (~1833 B/s)
+Upload:   23730 bytes in 5s (~4746 B/s)
+Established connections: 16
+Top IPs by observed packet bytes (sampled capture):
+No packet data captured (sudo permission or low traffic may be the cause).
+
+===== 2026-12-27 17:38:50 =====
+Interface: en0
+Download: 2362 bytes in 5s (~472 B/s)
+Upload:   30995 bytes in 5s (~6199 B/s)
+Established connections: 16
+Top IPs by observed packet bytes (sampled capture):
+No packet data captured (sudo permission or low traffic may be the cause).
+
+===== 2026-12-27 17:39:45 =====
+Interface: en0
+Download: 528 bytes in 5s (~105 B/s)
+Upload:   480 bytes in 5s (~96 B/s)
+Established connections: 16
+Top IPs by observed packet bytes (sampled capture):
+No packet data captured (sudo permission or low traffic may be the cause).
+
+===== 2026-12-27 17:39:55 =====
+Interface: en0
+Download: 6428 bytes in 5s (~1285 B/s)
+Upload:   11901 bytes in 5s (~2380 B/s)
+Established connections: 17
+Top IPs by observed packet bytes (sampled capture):
+2500 216.239.38.120.443
+2500 172.31.1.1.58507
+363 172.16.0.5.53
+145 172.31.1.1.64704
+145 172.31.1.1.60494
+
+===== 2026-12-27 17:40:08 =====
+Interface: en0
+Download: 1022 bytes in 5s (~204 B/s)
+Upload:   2042 bytes in 5s (~408 B/s)
+Established connections: 15
+Top IPs by observed packet bytes (sampled capture):
+No packet data captured (sudo permission or low traffic may be the cause).
+
+===== 2026-12-27 17:40:18 =====
+Interface: en0
+Download: 2124 bytes in 5s (~424 B/s)
+Upload:   1497 bytes in 5s (~299 B/s)
+Established connections: 12
+Top IPs by observed packet bytes (sampled capture):
+0 172.31.1.1.60888
+0 142.251.152.14.443
+
+===== 2026-12-27 17:40:29 =====
+Interface: en0
+Download: 1165 bytes in 5s (~233 B/s)
+Upload:   786 bytes in 5s (~157 B/s)
+Established connections: 11
+Top IPs by observed packet bytes (sampled capture):
+No packet data captured (sudo permission or low traffic may be the cause).
+
+===== 2026-12-27 17:40:42 =====
+Interface: en0
+Download: 6721 bytes in 5s (~1344 B/s)
+Upload:   5952 bytes in 5s (~1190 B/s)
+Established connections: 12
+Top IPs by observed packet bytes (sampled capture):
+230 172.16.0.5.53
+134 172.31.1.1.3422
+96 172.31.1.1.7677
+0 188.114.98.0.443
+0 172.31.1.1.52396
+
+===== 2026-12-27 17:40:50 =====
+Interface: en0
+Download: 5906 bytes in 5s (~1181 B/s)
+Upload:   7910 bytes in 5s (~1582 B/s)
+Established connections: 13
+Top IPs by observed packet bytes (sampled capture):
+0 172.31.1.1.59646
+0 172.31.1.1.54331
+0 142.251.13.113.443
+0 140.82.113.26.443
+
+===== 2026-12-27 17:41:06 =====
+Interface: en0
+Download: 155314 bytes in 5s (~31062 B/s)
+Upload:   86672 bytes in 5s (~17334 B/s)
+Established connections: 11
+Top IPs by observed packet bytes (sampled capture):
+5000 160.79.104.10.443
+2500 10.185.190.44.64054
+2500 10.185.190.44.60426
+1350 10.185.190.44.59470
+1350 10.10.34.36.443
+
+===== 2026-12-27 17:41:19 =====
+Interface: en0
+Download: 39763 bytes in 5s (~7952 B/s)
+Upload:   5829 bytes in 5s (~1165 B/s)
+Established connections: 15
+Top IPs by observed packet bytes (sampled capture):
+304 10.185.190.44.137
+304 10.185.190.255.137
+
+===== 2026-12-27 17:41:29 =====
+Interface: en0
+Download: 0 bytes in 5s (~0 B/s)
+Upload:   698 bytes in 5s (~139 B/s)
+Established connections: 15
+Top IPs by observed packet bytes (sampled capture):
+100 10.185.190.44.137
+100 10.185.190.255.137
+
+===== 2026-12-27 17:41:40 =====
+Interface: en0
+Download: 120 bytes in 5s (~24 B/s)
+Upload:   584 bytes in 5s (~116 B/s)
+Established connections: 13
+Top IPs by observed packet bytes (sampled capture):
+114 224.0.0.251.5353
+114 10.185.190.181.5353
+100 10.185.190.44.137
+100 10.185.190.255.137
+0 23.73.2.98.443
+
+===== 2026-12-27 17:41:50 =====
+Interface: en0
+Download: 742 bytes in 5s (~148 B/s)
+Upload:   1650 bytes in 5s (~330 B/s)
+Established connections: 11
+Top IPs by observed packet bytes (sampled capture):
+50 10.185.190.44.137
+50 10.185.190.255.137
+0 66.102.1.188.5228
+0 172.64.155.209.443
+0 160.79.104.10.443
+
+===== 2026-12-27 17:42:00 =====
+Interface: en0
+Download: 1433 bytes in 5s (~286 B/s)
+Upload:   12518 bytes in 5s (~2503 B/s)
+Established connections: 11
+Top IPs by observed packet bytes (sampled capture):
+114 224.0.0.251.5353
+114 10.185.190.181.5353
+
+===== 2026-12-27 17:43:39 =====
+Interface: en0
+Download: 0 bytes in 5s (~0 B/s)
+Upload:   1292 bytes in 5s (~258 B/s)
+Established connections: 11
+Top IPs by observed packet bytes (sampled capture):
+No packet data captured (sudo permission or low traffic may be the cause).
+
+===== 2026-12-27 17:43:52 =====
+Interface: en0
+Download: 17679 bytes in 5s (~3535 B/s)
+Upload:   33577 bytes in 5s (~6715 B/s)
+Established connections: 12
+Top IPs by observed packet bytes (sampled capture):
+No packet data captured (sudo permission or low traffic may be the cause).
+
+===== 2026-12-27 17:44:09 =====
+Interface: en0
+Download: 2805 bytes in 5s (~561 B/s)
+Upload:   16023 bytes in 5s (~3204 B/s)
+Established connections: 12
+Top IPs by observed packet bytes (sampled capture):
+No packet data captured (sudo permission or low traffic may be the cause).
+
+===== 2026-12-27 17:53:40 =====
+Interface: en0
+Download: 599 bytes in 5s (~119 B/s)
+Upload:   453 bytes in 5s (~90 B/s)
+Established connections: 13
+Top IPs by observed packet bytes (sampled capture):
+No packet data captured (sudo permission or low traffic may be the cause).
+
+===== 2026-12-27 17:53:45 =====
+Interface: en0
+Download: 15301 bytes in 5s (~3060 B/s)
+Upload:   7786 bytes in 5s (~1557 B/s)
+Established connections: 13
+Top IPs by observed packet bytes (sampled capture):
+No packet data captured (sudo permission or low traffic may be the cause).
+
+===== 2026-12-27 17:53:51 =====
+Interface: en0
+Download: 570 bytes in 5s (~114 B/s)
+Upload:   570 bytes in 5s (~114 B/s)
+Established connections: 13
+Top IPs by observed packet bytes (sampled capture):
+No packet data captured (sudo permission or low traffic may be the cause).
+
+===== 2026-12-27 17:53:56 =====
+Interface: en0
+Download: 0 bytes in 5s (~0 B/s)
+Upload:   0 bytes in 5s (~0 B/s)
+Established connections: 13
+Top IPs by observed packet bytes (sampled capture):
+No packet data captured (sudo permission or low traffic may be the cause).
+
+===== 2026-12-27 17:54:01 =====
+Interface: en0
+Download: 0 bytes in 5s (~0 B/s)
+Upload:   0 bytes in 5s (~0 B/s)
+Established connections: 13
+Top IPs by observed packet bytes (sampled capture):
+No packet data captured (sudo permission or low traffic may be the cause).
+
+===== 2026-12-27 17:54:06 =====
+Interface: en0
+Download: 0 bytes in 5s (~0 B/s)
+Upload:   0 bytes in 5s (~0 B/s)
+Established connections: 13
+Top IPs by observed packet bytes (sampled capture):
+No packet data captured (sudo permission or low traffic may be the cause).
+
+===== 2026-12-27 17:54:11 =====
+Interface: en0
+Download: 1459 bytes in 5s (~291 B/s)
+Upload:   1110 bytes in 5s (~222 B/s)
+Established connections: 13
+Top IPs by observed packet bytes (sampled capture):
+No packet data captured (sudo permission or low traffic may be the cause).
+
+===== 2026-12-27 17:54:16 =====
+Interface: en0
+Download: 54 bytes in 5s (~10 B/s)
+Upload:   54 bytes in 5s (~10 B/s)
+Established connections: 13
+Top IPs by observed packet bytes (sampled capture):
+No packet data captured (sudo permission or low traffic may be the cause).
+
+===== 2026-12-27 17:54:21 =====
+Interface: en0
+Download: 54 bytes in 5s (~10 B/s)
+Upload:   54 bytes in 5s (~10 B/s)
+Established connections: 13
+Top IPs by observed packet bytes (sampled capture):
+No packet data captured (sudo permission or low traffic may be the cause).
+
+===== 2026-12-27 17:56:53 =====
+Interface: en0
+Download: 186 bytes in 5s (~37 B/s)
+Upload:   190 bytes in 5s (~38 B/s)
+Established connections: 15
+Top IPs by observed packet bytes (sampled capture):
+No packet data captured (sudo permission or low traffic may be the cause).
+
+===== 2026-12-27 17:56:58 =====
+Interface: en0
+Download: 362 bytes in 5s (~72 B/s)
+Upload:   324 bytes in 5s (~64 B/s)
+Established connections: 14
+Top IPs by observed packet bytes (sampled capture):
+No packet data captured (sudo permission or low traffic may be the cause).
+
+===== 2026-12-27 17:57:03 =====
+Interface: en0
+Download: 260 bytes in 5s (~52 B/s)
+Upload:   162 bytes in 5s (~32 B/s)
+Established connections: 13
+Top IPs by observed packet bytes (sampled capture):
+No packet data captured (sudo permission or low traffic may be the cause).
+
+===== 2026-12-27 17:57:08 =====
+Interface: en0
+Download: 1568 bytes in 5s (~313 B/s)
+Upload:   408 bytes in 5s (~81 B/s)
+Established connections: 13
+Top IPs by observed packet bytes (sampled capture):
+No packet data captured (sudo permission or low traffic may be the cause).
+
+===== 2026-12-27 17:57:13 =====
+Interface: en0
+Download: 939 bytes in 5s (~187 B/s)
+Upload:   756 bytes in 5s (~151 B/s)
+Established connections: 13
+Top IPs by observed packet bytes (sampled capture):
+No packet data captured (sudo permission or low traffic may be the cause).
+
+===== 2026-12-27 17:57:19 =====
+Interface: en0
+Download: 228 bytes in 5s (~45 B/s)
+Upload:   216 bytes in 5s (~43 B/s)
+Established connections: 13
+Top IPs by observed packet bytes (sampled capture):
+No packet data captured (sudo permission or low traffic may be the cause).
+
+===== 2026-12-27 17:59:37 =====
+Interface: en0
+Download: 108 bytes in 5s (~21 B/s)
+Upload:   7848 bytes in 5s (~1569 B/s)
+Established connections: 12
+Top IPs by observed packet bytes (sampled capture):
+No packet data captured (sudo permission or low traffic may be the cause).
+
+===== 2026-12-27 17:59:53 =====
+Interface: en0
+Download: 1673 bytes in 5s (~334 B/s)
+Upload:   1163 bytes in 5s (~232 B/s)
+Established connections: 11
+Top IPs by observed packet bytes (sampled capture):
+No packet data captured (sudo permission or low traffic may be the cause).
+
+===== 2026-12-27 18:03:32 =====
+Interface: en0
+Download: 4788 bytes in 5s (~957 B/s)
+Upload:   7654 bytes in 5s (~1530 B/s)
+Established connections: 13
+Top IPs by observed packet bytes (sampled capture):
+No packet data captured (sudo permission or low traffic may be the cause).
+
+===== 2026-12-27 18:03:44 =====
+Interface: en0
+Download: 8471 bytes in 5s (~1694 B/s)
+Upload:   5877 bytes in 5s (~1175 B/s)
+Established connections: 13
+Top IPs by observed packet bytes (sampled capture):
+52 104.18.39.21
+52 10.185.190.44
+0 142.250.117.94
+0 104.18.32.47
+
+===== 2026-12-27 18:03:54 =====
+Interface: en0
+Download: 762 bytes in 5s (~152 B/s)
+Upload:   608 bytes in 5s (~121 B/s)
+Established connections: 13
+Top IPs by observed packet bytes (sampled capture):
+No packet data captured (sudo permission or low traffic may be the cause).
+
+===== 2026-12-27 18:04:04 =====
+Interface: en0
+Download: 108 bytes in 5s (~21 B/s)
+Upload:   108 bytes in 5s (~21 B/s)
+Established connections: 13
+Top IPs by observed packet bytes (sampled capture):
+2645 10.185.190.44
+2593 142.251.152.120
+52 104.18.39.21
+0 74.125.71.188
+
+===== 2026-12-27 18:04:14 =====
+Interface: en0
+Download: 2292 bytes in 5s (~458 B/s)
+Upload:   9595 bytes in 5s (~1919 B/s)
+Established connections: 13
+Top IPs by observed packet bytes (sampled capture):
+0 142.251.157.14
+0 140.82.112.26
+0 10.185.190.44
+
+===== 2026-12-27 18:04:32 =====
+Interface: en0
+Download: 1004 bytes in 5s (~200 B/s)
+Upload:   762 bytes in 5s (~152 B/s)
+Established connections: 13
+Top IPs by observed packet bytes (sampled capture):
+No packet data captured (sudo permission or low traffic may be the cause).
+

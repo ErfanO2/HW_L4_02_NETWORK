@@ -1,0 +1,74 @@
+SSH KEY PAIR GUIDE (RSA 2048)
+=============================
+
+The commands below are intended for macOS Terminal.
+
+1) Generate an RSA 2048-bit key pair
+------------------------------------
+mkdir -p ~/.ssh
+chmod 700 ~/.ssh
+
+ssh-keygen -t rsa -b 2048 -C "your_email@example.com" -f ~/.ssh/id_rsa_network
+
+This creates:
+- ~/.ssh/id_rsa_network       (private key: keep secret)
+- ~/.ssh/id_rsa_network.pub   (public key: safe to install on the remote server)
+
+Choose a passphrase when prompted for better protection of the private key.
+
+2) Display the public key in OpenSSH format
+-------------------------------------------
+cat ~/.ssh/id_rsa_network.pub
+
+The .pub file is already in the standard OpenSSH public-key format. Copy its complete single line to the remote account's ~/.ssh/authorized_keys file.
+
+3) Install the public key on a remote account
+---------------------------------------------
+If password-based SSH access is currently enabled, run:
+
+ssh-copy-id -i ~/.ssh/id_rsa_network.pub username@server.example.com
+
+If ssh-copy-id is unavailable, the administrator can append the public key line to:
+~/.ssh/authorized_keys
+
+On the remote Linux server, permissions should normally be:
+
+chmod 700 ~/.ssh
+chmod 600 ~/.ssh/authorized_keys
+
+4) How passwordless public-key authentication works
+----------------------------------------------------
+- The client keeps the private key locally.
+- The server stores the matching public key in the account's authorized_keys file.
+- During SSH authentication, the server sends a challenge.
+- The client proves possession of the private key by signing data.
+- The server verifies the proof using the stored public key.
+- If the key is authorized and other server policies allow access, login succeeds without sending the account password.
+
+"Passwordless" means the remote account password is not required for this authentication method. A local private-key passphrase may still be requested unless an SSH agent is used.
+
+5) SSH client configuration
+----------------------------
+Create or edit ~/.ssh/config:
+
+Host myserver
+    HostName server.example.com
+    User username
+    Port 22
+    IdentityFile ~/.ssh/id_rsa_network
+    IdentitiesOnly yes
+
+Protect the configuration file:
+
+chmod 600 ~/.ssh/config
+
+Connect using the alias:
+
+ssh myserver
+
+6) Important security notes
+---------------------------
+- Never share or upload the private key (id_rsa_network).
+- Only the .pub public key should be copied to the server.
+- Replace example username and hostname with real values supplied by the server administrator.
+- Do not disable password authentication on a remote server until key login has been tested and an alternative recovery path is available.

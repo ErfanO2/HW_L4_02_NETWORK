@@ -1,0 +1,30 @@
+HTTPS TEST REPORT
+=================
+Target: https://google.com
+Date: Sun Dec 27 17:11:43 +0330 2026
+
+[1] HTTPS request and certificate validation
+HTTP status: 200
+Remote IP: 216.239.38.120
+curl certificate verification: PASSED
+
+[2] TLS version
+Negotiated TLS: TLSv1.3
+
+[3] Certificate chain verification (OpenSSL)
+OpenSSL chain verification: PASSED
+
+Certificate chain (certificate subjects):
+subject=CN=*.google.com
+issuer=C=US, O=Google Trust Services, CN=WR2
+
+subject=C=US, O=Google Trust Services, CN=WR2
+issuer=C=US, O=Google Trust Services LLC, CN=GTS Root R1
+
+subject=C=US, O=Google Trust Services LLC, CN=GTS Root R1
+issuer=C=BE, O=GlobalSign nv-sa, OU=Root CA, CN=GlobalSign Root CA
+
+
+[4] Leaf certificate expiry
+Certificate expires: Feb 22 08:34:08 2027 GMT
+Expiry status: NOT EXPIRED
