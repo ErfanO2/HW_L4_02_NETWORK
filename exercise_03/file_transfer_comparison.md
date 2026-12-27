@@ -2,80 +2,84 @@
 
 ## 1. Main differences
 
-| Protocol | Meaning | Security | Typical use |
-|---|---|---|---|
-| FTP | File Transfer Protocol | Traditional FTP sends credentials and data without encryption unless extended with TLS (FTPS) | Legacy or isolated environments |
-| SFTP | SSH File Transfer Protocol | Runs over SSH; encrypts authentication and file transfer | Secure file management and transfers |
-| SCP | Secure Copy Protocol | Uses SSH encryption and authentication | Simple direct file copy |
+These three protocols are used to transfer files between computers, but they work differently.
 
-**Important:** SFTP is not "FTP over SSH". It is a separate file-transfer protocol that operates through SSH.
+| Protocol | Security | Main use |
+|---|---|---|
+| FTP | Does not encrypt data by default | Basic file transfer |
+| SFTP | Encrypts data using SSH | Secure file transfer |
+| SCP | Encrypts data using SSH | Copying files between computers |
+
+SFTP and SCP both use SSH, but they are not the same protocol. SFTP is designed for managing and transferring files, while SCP is mainly used to copy files.
 
 ## 2. Advantages and disadvantages
 
 ### FTP
+
 **Advantages**
-- Widely supported by older systems and tools.
-- Can be useful in legacy environments.
+- Easy to use.
+- Supported by many older systems.
 
 **Disadvantages**
-- Plain FTP does not encrypt credentials or transferred data.
-- Often needs additional firewall/NAT configuration because of its data connections.
-- Should not be used for sensitive transfers unless protected by a secure variant such as FTPS.
+- Does not encrypt usernames, passwords, or files by default.
+- Not a good choice for transferring sensitive data over the internet.
 
 ### SFTP
+
 **Advantages**
-- Encrypts data and authentication through SSH.
-- Supports listing, uploading, downloading, renaming, and remote file operations.
-- Usually works through a single SSH service/port.
+- Encrypts files and login information.
+- Can upload, download, rename, and manage files.
+- Uses SSH for secure connections.
 
 **Disadvantages**
-- Requires an SSH server and account access.
-- May be less convenient for systems that only support FTP.
+- Needs an SSH server.
+- May not work with systems that only support FTP.
 
 ### SCP
+
 **Advantages**
-- Simple command for copying files between hosts.
-- Uses SSH encryption and authentication.
-- Useful for quick one-off transfers.
+- Simple way to copy files between computers.
+- Uses SSH to protect the transfer.
+- Useful when you only need to copy files.
 
 **Disadvantages**
-- Less suitable than SFTP for interactive file management.
-- Offers fewer file-management features.
-- Modern OpenSSH SCP uses SFTP internally by default; legacy SCP mode differs.
+- Has fewer file management features than SFTP.
+- Not as useful for working with remote directories.
 
-## 3. Which is suitable for each scenario?
+## 3. When should we use each one?
 
-- **Legacy system that only supports plain FTP:** FTP may be required for compatibility, but avoid sending sensitive data over untrusted networks. Prefer FTPS or migration to SFTP.
-- **Secure upload/download and remote directory management:** SFTP is generally the best choice.
-- **Quickly copy one file to a known remote path:** SCP is convenient.
+- **FTP:** When working with an old system that only supports FTP. It should not be used for sensitive data without additional protection.
+- **SFTP:** When you need to transfer files securely and manage files on a remote server.
+- **SCP:** When you just want to copy a file from one computer to another.
 
 ## 4. Command examples
 
 ### FTP
-Connect to an FTP server (use only where the server/network is trusted or FTP is otherwise protected):
 
 ```bash
 ftp ftp.example.com
 ```
 
 ### SFTP
-Connect interactively:
+
+Connect to a server:
 
 ```bash
 sftp username@example.com
 ```
 
-Upload a local file from the SFTP prompt:
+Upload a file after connecting:
 
 ```text
 put report.txt
 ```
 
 ### SCP
-Copy a local file to a remote server:
+
+Copy a file to a remote server:
 
 ```bash
 scp report.txt username@example.com:/home/username/
 ```
 
-Replace the example hostname, username, and paths with values supplied by the administrator. Do not put real passwords in command history.
+Replace the example username, server name, and file paths with your own values.

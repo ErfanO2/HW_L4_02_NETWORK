@@ -1,48 +1,48 @@
 # SSH Tunneling Guide
 
-SSH tunneling forwards network traffic through an encrypted SSH connection.
+SSH tunneling sends network traffic through an encrypted SSH connection. It can be used to connect to services that are not directly accessible.
 
-The examples use documentation-only values. Replace usernames, hostnames, and ports with values from a server administrator.
+The examples use fake server names and usernames. Replace them with real values when using your own server.
 
 ## 1. Local port forwarding
 
-Local forwarding makes a service reachable through a port on the local computer. Traffic sent to the local port travels through SSH and is forwarded from the SSH server to the target service.
+Local forwarding lets us access a remote service through a port on our own computer.
 
 **Example**
 
-A database is reachable from an SSH server at `db.internal:5432`. From the laptop:
+Imagine a database is available on a remote network at `db.internal:5432`. We can connect to it through an SSH server:
 
 ```bash
 ssh -L 15432:db.internal:5432 username@bastion.example.com
 ```
 
-Then configure the local database client to connect to:
+Now we can connect our database client to:
 
 ```text
 127.0.0.1:15432
 ```
 
-**Real use case:** A developer securely accesses an internal database that is not exposed directly to the public internet.
+**Real use case:** Accessing a company database from a laptop without making the database public.
 
 ## 2. Remote port forwarding
 
-Remote forwarding opens a listening port on the remote SSH server and forwards incoming connections through the SSH connection to a service reachable from the local machine.
+Remote forwarding does the opposite. It makes a service running on our computer reachable through a port on a remote SSH server.
 
 **Example**
 
-A local development web server listens on `localhost:3000`. Run:
+Imagine a web server is running on our computer at `localhost:3000`. We can use:
 
 ```bash
 ssh -R 18080:localhost:3000 username@remote.example.com
 ```
 
-If the SSH server permits remote forwarding, a service on the remote host can connect to its `localhost:18080` and reach the developer's local web server.
+If the SSH server allows remote forwarding, a connection to `localhost:18080` on that server will reach our local web server.
 
-**Real use case:** Temporarily make a locally running development application reachable from a remote machine for testing. Server-side SSH policy controls whether and where the forwarded port can be accessed.
+**Real use case:** Letting someone on a remote server test a web application running on our computer.
 
 ## 3. Dynamic port forwarding (SOCKS proxy)
 
-Dynamic forwarding creates a local SOCKS proxy. Applications configured to use that proxy can send different destination connections through the SSH server.
+Dynamic forwarding creates a local SOCKS proxy. Applications that use this proxy can send their traffic through the SSH server.
 
 **Example**
 
@@ -50,19 +50,19 @@ Dynamic forwarding creates a local SOCKS proxy. Applications configured to use t
 ssh -D 1080 -N username@bastion.example.com
 ```
 
-Configure a browser or other application to use a SOCKS5 proxy at:
+Then configure the application to use a SOCKS5 proxy:
 
 ```text
 Host: 127.0.0.1
 Port: 1080
 ```
 
-**Real use case:** Route selected application traffic through an organization's SSH gateway when authorized by the organization.
+**Real use case:** Sending selected application traffic through an organization's SSH server.
 
 ## 4. Security considerations
 
-- Use SSH only on servers and networks where you are authorized.
-- Keep private keys protected and verify server host keys.
-- Forward only the ports needed.
-- Remember that SSH encrypts the tunnel between the client and SSH server; it does not automatically encrypt traffic beyond the tunnel endpoint.
-- Remote forwarding may be restricted by server configuration.
+- Only connect to servers you are allowed to use.
+- Keep your private SSH key safe.
+- Forward only the ports you need.
+- SSH encrypts traffic between your computer and the SSH server. It does not automatically encrypt traffic after that point.
+- The SSH server must allow port forwarding for these commands to work.
